@@ -1,0 +1,9 @@
+cat > requirements.txt << 'EOF'
+deepeval==0.21.0
+langsmith
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-core
+python-dotenv
+EOF

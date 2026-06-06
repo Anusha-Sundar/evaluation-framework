@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+.env
+__pycache__/
+*.pyc
+.deepeval/
+chroma_pdf_db/
+venv/
+.venv/
+EOF
